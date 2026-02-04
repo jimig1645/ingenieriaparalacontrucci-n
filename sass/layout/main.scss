@@ -1,0 +1,51 @@
+@use "../utilities/variables.scss" as *;
+
+main {
+    padding-top: 110px;
+
+    h1,
+    h2 {
+        text-align: center;
+        font-family: var(--font-title);
+    }
+
+
+    .mobile {
+        display: none;
+        padding-top: 30px;
+        font-size: 1.4rem;
+        font-weight: 600;
+        text-align: center;
+    }
+
+  
+    .grid {
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 20% 80%;
+        grid-template-areas: "contenido aside";
+        margin: 0 80px 0 50px;
+        padding-top: 50px;
+        align-items: center;
+
+        .contp {
+            grid-area: contenido;
+
+            p {
+                padding-bottom: 100px;
+                font-family: var(--font-text);
+            }
+        }
+
+        aside {
+            grid-area: aside;
+        }
+    }
+
+
+    .nh3 {
+        text-align: center;
+        margin: 100px 0 200px;
+        font-family: var(--font-title);
+    }
+}

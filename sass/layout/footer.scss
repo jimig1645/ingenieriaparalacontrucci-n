@@ -1,0 +1,17 @@
+@use "../utilities/variables.scss" as *;
+
+footer {
+    background-color: var(--color-principal);
+    color: #fff;
+
+    .imgFooter {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+        width: 40px;
+    }
+
+    .ulFooter li {
+        font-weight: 500;
+    }
+}

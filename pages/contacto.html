@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+            <div class="container">
+                <!-- Logo -->
+                <a class="navbar-brand fw-bold me-5" href="../index.html">
+                    <img src="../img/logo.png" alt="Logo" style="height: 80px;">
+                </a>
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarM"
+                    aria-controls="navbarM" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú -->
+                <div class="collapse navbar-collapse" id="navbarM">
+                    <ul class="navbar-nav ms-auto d-flex gap-4">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">INICIO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="productos.html">PRODUCTOS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">NOSOTROS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="galeria.html">GALERÍA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">CONTACTO</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="container py-5">
+
+        <section class="row">
+            <div>
+                <h2>Contacto</h2>
+            </div>
+        </section>
+
+        <!-- Formulario -->
+        <section class="row">
+            <div class="container my-5">
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6">
+                        <form class="p-4 shadow-sm rounded bg-white">
+
+                            <div class="mb-4">
+                                <label for="nombreCompleto" class="form-label fw-bold">Nombre y Apellido</label>
+                                <input type="text" class="form-control" id="nombreCompleto" name="nombreCompleto"
+                                    required>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="empresa" class="form-label fw-bold">Empresa / Comercio</label>
+                                <input type="text" class="form-control" id="empresa" name="empresa">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="pais" class="form-label fw-bold">País</label>
+                                <select class="form-select" id="pais" name="pais" required>
+                                    <option value="">Seleccione un país</option>
+                                    <option value="Argentina">Argentina</option>
+                                    <option value="Brasil">Brasil</option>
+                                    <option value="Chile">Chile</option>
+                                    <option value="Uruguay">Uruguay</option>
+                                    <option value="Paraguay">Paraguay</option>
+                                    <option value="Perú">Perú</option>
+                                    <option value="Colombia">Colombia</option>
+                                    <option value="Bolivia">Bolivia</option>
+                                    <option value="Otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="correo" class="form-label fw-bold">Email</label>
+                                <input type="email" class="form-control" id="correo" name="correo" required>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="telefonoMovil" class="form-label fw-bold">Tel. Móvil</label>
+                                <input type="tel" class="form-control" id="telefonoMovil" name="telefonoMovil">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="provincia" class="form-label fw-bold">Provincia</label>
+                                <input type="text" class="form-control" id="provincia" name="provincia">
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-naranja w-100">Enviar</button>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--SECCIÓN DÓNDE ESTAMOS -->
+        <section class="row mt-5">
+            <div class="container">
+                <h2 class="text-center mb-4">¿Dónde estamos?</h2>
+
+                <!-- Dirección -->
+                <p class="text-center mb-4">
+                    La Noria 48, Pavón, Exaltación de la Cruz<br>
+                    Provincia de Buenos Aires, Argentina
+                </p>
+
+                <!-- Mapa Google Maps responsive -->
+                <div class="ratio ratio-16x9">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.63271231236!2d-59.0021366847834!3d-34.37809198050085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bfe3d0d1c3e06b%3A0x8e6d7f5c75e70b6d!2sLa%20Noria%2048%2C%20Exaltaci%C3%B3n%20de%20la%20Cruz%2C%20Buenos%20Aires%2C%20Argentina!5e0!3m2!1ses-419!2sar!4v1706000000000!5m2!1ses-419!2sar"
+                        style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-5 py-4">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="imgFooter">
+                <img src="../img/linkedin.png" alt="linkedin">
+            </div>
+            <div class="ulFooter">
+                <ul class="list-unstyled d-flex gap-4 mb-0">
+                    <li>DIRECCION</li>
+                    <li>TELEFONO</li>
+                    <li>EMAIL</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

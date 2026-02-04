@@ -1,0 +1,280 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* Variables */
+:root {
+    --color-principal: #FF8C42;
+    --color-principal-oscuro: #E6762F;
+    --color-claro: #f8f6f5;
+    --color-texto: #2f2f2f;
+}
+
+/* Body */
+body {
+    background-color: var(--color-claro);
+    color: var(--color-texto);
+}
+
+/* Header*/
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NavBar */
+.navbar {
+    background-color: var(--color-principal);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff;
+    font-weight: 600;
+    padding: 6px 12px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--color-texto);
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 6px;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--color-texto);
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 20%;
+    width: 60%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 3px;
+}
+
+/* Botones */
+
+.btn-naranja {
+    background-color: var(--color-principal);
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-naranja:hover {
+    background-color: var(--color-principal-oscuro);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-naranja:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 140, 66, 0.4);
+}
+
+/* Main */
+main {
+    padding-top: 90px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Cards */
+.card {
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-text {
+    text-align: center;
+}
+
+.card-title {
+    color: var(--color-principal-oscuro);
+    font-weight: 700;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+/* Carrousel */
+.carousel-item {
+    height: 500px;
+}
+
+.carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#carouselExample {
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Títulos */
+h1,
+h2 {
+    text-align: center;
+}
+
+h1 {
+    color: var(--color-principal-oscuro);
+}
+
+.titulo-hero {
+    position: relative;
+    background:
+        url("../img/fondoladrillos.jpg") center / cover;
+    padding: 80px 20px;
+    overflow: hidden;
+}
+
+.titulo-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center,
+            rgba(255, 255, 255, 0) 55%,
+            rgba(255, 255, 255, 1) 100%);
+}
+
+.titulo-hero h1 {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* Footer */
+footer {
+    background-color: var(--color-principal);
+    color: #ffffff;
+}
+
+.ulFooter li {
+    font-weight: 500;
+}
+
+.imgFooter {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Grid - Nostros */
+.grid {
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "contenido aside";
+    grid-template-columns: 20% 80%;
+    margin-left: 50px;
+    margin-right: 80px;
+    padding-top: 50px;
+    align-items: center;
+
+}
+
+.grid .contp {
+    grid-area: contenido;
+}
+
+.grid aside {
+    grid-area: aside;
+}
+
+.grid .contp p {
+    padding-bottom: 100px;
+    margin-right: 10px;
+
+}
+
+.mobile {
+    display: none;
+    padding-top: 30px;
+}
+
+.nh3 {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 200px;
+}
+
+/* Media Queries */
+@media (max-width: 767px) {
+    .producto-fila {
+        flex-direction: column;
+        /* apila imagen y descripción */
+        text-align: center;
+        /* centra el texto */
+    }
+
+    .product-img {
+        margin: 0 auto;
+        /* centra la imagen */
+        max-width: 80%;
+        /* ocupa menos ancho en móvil */
+    }
+
+    .product-desc {
+        margin-top: 15px;
+        /* separa descripción de la imagen */
+    }
+
+    .grid {
+        margin: 0;
+        padding: 0 12px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "aside";
+    }
+
+    .grid .contp {
+        display: none;
+    }
+
+
+    .mobile {
+        display: block;
+        text-align: center;
+        margin: 20px 0;
+    }
+}
+
+@media (max-width: 991px) {
+
+    /* ancho donde colapsa el navbar */
+    .navbar-nav .nav-link.active::after {
+        display: none;
+        /* oculta la línea en móvil */
+    }
+}

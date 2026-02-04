@@ -1,0 +1,33 @@
+@media (max-width: 767px) {
+
+    main {
+        .mobile {
+            display: block;
+            margin: 40px 0 20px;
+        }
+
+        .grid {
+            min-height: auto;
+            margin: 0;
+            padding: 0 12px;
+            grid-template-columns: 1fr;
+            grid-template-areas: "aside";
+
+            .contp {
+                display: none;
+            }
+        }
+
+        .cards {
+            padding: 30px;
+        }
+    }
+
+}
+
+
+    @media (max-width: 991px) {
+        .navbar-nav .nav-link.active::after {
+            display: none;
+        }
+    }
