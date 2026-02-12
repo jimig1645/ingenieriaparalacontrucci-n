@@ -1,7 +1,7 @@
-@use "../utilities/variables.scss" as *;
+@use "../utilities/variables" as *;
 
 footer {
-    background-color: var(--color-principal);
+    background-color: $color-principal;
     color: #fff;
 
     .imgFooter {

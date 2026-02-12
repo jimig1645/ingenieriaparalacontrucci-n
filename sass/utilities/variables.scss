@@ -1,18 +1,8 @@
-:root {
-    --color-principal: #FF8C42;
-    --color-principal-oscuro: #000000;
-    --color-claro: #f8f6f5;
+$color-principal: #FF8C42;
+$color-principal-oscuro: #080808;
+$color-claro: #f8f6f5;
+$color-texto: #2f2f2f;
+$font-title: "Open Sans", sans-serif;
+$font-text: "Roboto", sans-serif;
 
-    --font-title: 'Montserrat', sans-serif;
-    --font-text: 'Roboto', sans-serif;
-}
 
-html,
-body {
-    overflow-x: hidden;
-}
-
-body {
-    background-color: var(--color-claro);
-    color: var(--color-principal-oscuro);
-}

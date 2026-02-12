@@ -1,8 +1,8 @@
-@use "../utilities/variables.scss" as *;
+@use "../utilities/variables" as *;
 
 header {
     .navbar {
-        background-color: var(--color-principal);
+        background-color: $color-principal;
         box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 
         .nav-link {
@@ -13,7 +13,7 @@ header {
             transition: all 0.3s ease;
 
             &:hover {
-                color: var(--color-principal-oscuro);
+                color: $color-principal-oscuro;
                 background-color: rgba(255, 255, 255, 0.4);
                 border-radius: 6px;
             }

@@ -1,4 +1,4 @@
-@use "../utilities/variables.scss" as *;
+@use "../utilities/variables" as *;
 
 main {
     padding-top: 110px;
@@ -6,7 +6,7 @@ main {
     h1,
     h2 {
         text-align: center;
-        font-family: var(--font-title);
+        font-family: $font-title;
     }
 
 
@@ -33,7 +33,7 @@ main {
 
             p {
                 padding-bottom: 100px;
-                font-family: var(--font-text);
+                font-family: $font-text;
             }
         }
 
@@ -46,6 +46,6 @@ main {
     .nh3 {
         text-align: center;
         margin: 100px 0 200px;
-        font-family: var(--font-title);
+        font-family: $font-title;
     }
 }

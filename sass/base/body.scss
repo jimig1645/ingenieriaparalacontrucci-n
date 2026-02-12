@@ -1,0 +1,11 @@
+@use "../utilities/variables" as *;
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: $color-claro;
+    color: $color-principal-oscuro;
+}

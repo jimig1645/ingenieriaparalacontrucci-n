@@ -11,7 +11,7 @@ body {
 }
 
 /* Variables */
-:root {
+root {
     --color-principal: #FF8C42;
     --color-principal-oscuro: #E6762F;
     --color-claro: #f8f6f5;

@@ -5,6 +5,16 @@
   list-style: none;
 }
 
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #f8f6f5;
+  color: #080808;
+}
+
 main #carouselExample {
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.08);
@@ -16,26 +26,8 @@ main #carouselExample img {
   object-fit: cover;
 }
 
-:root {
-  --color-principal: #FF8C42;
-  --color-principal-oscuro: #000000;
-  --color-claro: #f8f6f5;
-  --font-title: 'Montserrat', sans-serif;
-  --font-text: 'Roboto', sans-serif;
-}
-
-html,
-body {
-  overflow-x: hidden;
-}
-
-body {
-  background-color: var(--color-claro);
-  color: var(--color-principal-oscuro);
-}
-
 header .navbar {
-  background-color: var(--color-principal);
+  background-color: #FF8C42;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 header .navbar .nav-link {
@@ -46,7 +38,7 @@ header .navbar .nav-link {
   transition: all 0.3s ease;
 }
 header .navbar .nav-link:hover {
-  color: var(--color-principal-oscuro);
+  color: #080808;
   background-color: rgba(255, 255, 255, 0.4);
   border-radius: 6px;
 }
@@ -88,7 +80,7 @@ main {
 main h1,
 main h2 {
   text-align: center;
-  font-family: var(--font-title);
+  font-family: "Open Sans", sans-serif;
 }
 main .mobile {
   display: none;
@@ -111,7 +103,7 @@ main .grid .contp {
 }
 main .grid .contp p {
   padding-bottom: 100px;
-  font-family: var(--font-text);
+  font-family: "Roboto", sans-serif;
 }
 main .grid aside {
   grid-area: aside;
@@ -119,11 +111,11 @@ main .grid aside {
 main .nh3 {
   text-align: center;
   margin: 100px 0 200px;
-  font-family: var(--font-title);
+  font-family: "Open Sans", sans-serif;
 }
 
 footer {
-  background-color: var(--color-principal);
+  background-color: #FF8C42;
   color: #fff;
 }
 footer .imgFooter {
