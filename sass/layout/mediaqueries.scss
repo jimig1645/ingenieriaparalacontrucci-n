@@ -1,6 +1,8 @@
 @media (max-width: 767px) {
 
     main {
+        height: auto;
+
         .mobile {
             display: block;
             margin: 40px 0 20px;
@@ -18,16 +20,28 @@
             }
         }
 
-        .cards {
-            padding: 30px;
+        .container .row {
+
+            gap: 50px;
+
+
+            .cards {
+                padding: 30px;
+
+            }
         }
     }
 
 }
 
 
-    @media (max-width: 991px) {
-        .navbar-nav .nav-link.active::after {
-            display: none;
-        }
+
+@media (max-width: 991px) {
+    .navbar-nav .nav-link.active::after {
+        display: none;
     }
+
+    main {
+        height: auto;
+    }
+}

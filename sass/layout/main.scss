@@ -1,12 +1,46 @@
 @use "../utilities/variables" as *;
 
+
+
 main {
     padding-top: 110px;
+    height: 135rem;
+
+    .titulo-hero {
+        margin-top: -80px;
+    }
+
+    .galeria {
+        margin-top: -60px;
+    }
 
     h1,
     h2 {
         text-align: center;
         font-family: $font-title;
+        line-height: 1.2;
+    }
+
+    h2 {
+        margin-top: -50px;
+    }
+
+    .card-title {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 1.4rem;
+        line-height: 1.3;
+    }
+
+    .contactoIndex {
+        margin-top: 100px;
+    }
+
+    .form-control:focus {
+        box-shadow: none;
     }
 
 
@@ -18,7 +52,7 @@ main {
         text-align: center;
     }
 
-  
+
     .grid {
         min-height: 100vh;
         display: grid;
@@ -42,10 +76,37 @@ main {
         }
     }
 
+    .line {
+        margin-top: -20px;
+        color: rgb(218, 218, 218);
+        font-weight: 800;
+        text-align: center;
+
+    }
+
+    .btn {
+        font-weight: bold;
+        background-color: rgb(218, 218, 218);
+    }
+
+    .btn,
+    .mb-4 {
+        font-family: $font-text;
+    }
+
+    .mb-4 {
+        font-size: 1.2rem;
+    }
+
 
     .nh3 {
         text-align: center;
         margin: 100px 0 200px;
         font-family: $font-title;
     }
+}
+
+.productos-list h1 {
+    margin-bottom: 60px;
+
 }
